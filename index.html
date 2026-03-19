@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Redirecting...</title>
+    <script>
+      (function () {
+        var pages = [
+          "https://conandoil13-sketch.github.io/md2_2_timer/",
+          "https://conandoil13-sketch.github.io/md2_2_thunder/",
+          "https://conandoil13-sketch.github.io/md2_2_meetlove/",
+          "https://conandoil13-sketch.github.io/md2_2_vcdwiki/",
+        ];
+
+        var target = pages[Math.floor(Math.random() * pages.length)];
+        window.location.replace(target);
+      })();
+    </script>
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        background: #ffffff;
+      }
+    </style>
+  </head>
+  <body></body>
+</html>
